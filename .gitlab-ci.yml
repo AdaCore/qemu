@@ -22,3 +22,4 @@
 
 include:
   - local: '/.gitlab-ci.d/adacore.yml'
+  - component: $CI_SERVER_FQDN/it/gitlab-templates/gitleaks@~latest
